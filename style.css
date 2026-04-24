@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* HERO */
+.inicio {
+  background: #e5eef0;
+  padding: 60px;
+}
+
+.inicio h1 {
+  color: #178f8f;
+  font-size: 50px;
+}
+
+/* BLOQUES */
+.seccion {
+  display: flex;
+  padding: 60px;
+}
+
+/* TEXTO */
+.texto {
+  width: 50%;
+}
+
+.texto h2 {
+  color: gray;
+}
+
+/* IMAGEN */
+.imagen {
+  width: 50%;
+}
+
+.imagen img {
+  width: 100%;
+}
+
+/* FOOTER */
+.pie {
+  background: black;
+  color: white;
+  padding: 60px;
+}
+
+.columnas {
+  display: flex;
+}
+
+.columnas div {
+  width: 25%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .seccion {
+    flex-direction: column;
+  }
+
+  .texto, .imagen {
+    width: 100%;
+  }
+
+  .columnas {
+    flex-direction: column;
+  }
+
+  .columnas div {
+    width: 100%;
+  }
+}
